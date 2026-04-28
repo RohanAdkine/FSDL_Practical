@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div class="toggle">
+    <label><input type="radio" name="plan" onclick="changePrice('monthly')" checked> Monthly</label>
+    <label><input type="radio" name="plan" onclick="changePrice('yearly')"> Yearly</label>
+</div>
+
+<div class="container">
+    <div class="card">
+        <img src="https://via.placeholder.com/150" alt="Basic">
+        <h2>Basic</h2>
+        <p>₹<span id="basic">100</span></p>
+    </div>
+
+    <div class="card">
+        <img src="https://via.placeholder.com/150" alt="Pro">
+        <h2>Pro</h2>
+        <p>₹<span id="pro">200</span></p>
+    </div>
+
+    <div class="card">
+        <img src="https://via.placeholder.com/150" alt="Premium">
+        <h2>Premium</h2>
+        <p>₹<span id="premium">300</span></p>
+    </div>
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>
+
+

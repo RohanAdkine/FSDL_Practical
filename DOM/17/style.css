@@ -1,0 +1,19 @@
+body{
+text-align:center;
+font-family:Arial;
+background:#f4f4f4;
+}
+
+select{
+padding:10px;
+margin:20px;
+}
+
+.item{
+background:white;
+width:300px;
+margin:20px auto;
+padding:20px;
+border-radius:10px;
+box-shadow:2px 2px 10px gray;
+}

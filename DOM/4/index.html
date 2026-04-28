@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html>
+<head>
+<title>Real-Time Profile Previewer</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<h2>Profile Previewer</h2>
+
+<div class="container">
+
+<div class="form-box">
+<input type="text" id="name" placeholder="Enter Name" onkeyup="updateProfile()">
+
+<input type="text" id="email" placeholder="Enter Email" onkeyup="updateProfile()">
+
+<input type="text" id="bio" placeholder="Enter Bio" onkeyup="updateProfile()">
+
+<input type="text" id="image" placeholder="Enter Image URL" onkeyup="updateProfile()">
+</div>
+
+
+<div class="profile-card">
+
+<img id="previewImage"
+src="https://via.placeholder.com/150">
+
+<h3 id="previewName">Your Name</h3>
+
+<p id="previewEmail">your@email.com</p>
+
+<p id="previewBio">Your bio appears here</p>
+
+</div>
+
+</div>
+
+<script src="script.js"></script>
+
+</body>
+</html>

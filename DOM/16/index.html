@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Quiz App</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<h1>Simple Quiz Application</h1>
+
+<div class="quiz-box">
+
+<h3>1. What does HTML stand for?</h3>
+<input type="radio" name="q1" value="wrong"> Hyper Tool Markup Language <br>
+<input type="radio" name="q1" value="correct"> Hyper Text Markup Language <br>
+
+<h3>2. Which language is used for styling?</h3>
+<input type="radio" name="q2" value="correct"> CSS <br>
+<input type="radio" name="q2" value="wrong"> Java <br>
+
+<h3>3. Which language makes websites interactive?</h3>
+<input type="radio" name="q3" value="correct"> JavaScript <br>
+<input type="radio" name="q3" value="wrong"> HTML <br>
+
+<br>
+
+<button onclick="checkScore()">Submit Quiz</button>
+
+<h2 id="result"></h2>
+
+</div>
+
+<script src="script.js"></script>
+
+</body>
+</html>

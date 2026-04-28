@@ -1,0 +1,12 @@
+body{
+    text-align: center;
+    font-family: Arial;
+    background: white;
+    color: black;
+    transition: 0.5s;
+}
+
+.dark{
+    background: black;
+    color: white;
+}

@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html>
+<head>
+<title>Image Gallery Filter</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<h1>Image Gallery</h1>
+
+<select id="category" onchange="filterImages()">
+<option value="all">All</option>
+<option value="nature">Nature</option>
+<option value="cars">Cars</option>
+</select>
+
+<div class="gallery">
+
+<img src="nature1.jpg" class="image nature">
+<img src="nature2.jpg" class="image nature">
+
+<img src="car1.jpg" class="image cars">
+<img src="car2.jpg" class="image cars">
+
+</div>
+
+<script src="script.js"></script>
+
+</body>
+</html>

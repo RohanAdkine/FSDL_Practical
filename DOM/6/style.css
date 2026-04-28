@@ -1,0 +1,29 @@
+body{
+    font-family: Arial;
+    text-align: center;
+    background: lightgray;
+}
+
+#productContainer{
+    display: flex;
+    justify-content: center;
+    gap: 20px;
+}
+
+.card{
+    background: white;
+    width: 200px;
+    padding: 10px;
+    border-radius: 10px;
+}
+
+img{
+    width: 100%;
+}
+
+button{
+    padding: 8px;
+    background: blue;
+    color: white;
+    border: none;
+}

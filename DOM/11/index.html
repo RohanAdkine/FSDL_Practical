@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Shopping Cart</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <div class="cart-item">
+        <h3>Product 1</h3>
+        <p>Price: ₹<span>500</span></p>
+        <button onclick="changeQty1(-1)">-</button>
+        <span id="qty1">1</span>
+        <button onclick="changeQty1(1)">+</button>
+    </div>
+
+    <div class="cart-item">
+        <h3>Product 2</h3>
+        <p>Price: ₹<span>300</span></p>
+        <button onclick="changeQty2(-1)">-</button>
+        <span id="qty2">1</span>
+        <button onclick="changeQty2(1)">+</button>
+    </div>
+
+    <h2>Total Price: ₹<span id="total">800</span></h2>
+
+    <script src="script.js"></script>
+</body>
+</html>
